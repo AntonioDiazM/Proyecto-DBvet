@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Creacion de paciente </title>
+    <link rel="stylesheet" href="css/estilos.css";/>
+</head>
+
+<body id="bg-web">
+
+
+    <!--zona de funciones como volver a la pagina principal-->
+    <section class="encabezado">
+        <a href="pag1.php"><button class="header-button" id="redirection-button" type="submit"> Volver a inicio </button></a>
+    </section >
+
+
+    <!--formulario para que el veterinario ingrese los datos de la nueva mascota-->
+    <section class="form-container" >
+        <form action="crearMascota.php" method="post" >
+
+            <h1> Nueva Mascota </h1>
+
+            <input class="datosMascota" type="text" id="nombreMascota" name="nombreMascota" placeholder="Nombre"/> 
+
+            <input class="datosMascota" type="text" id="especieMascota" name="especieMascota" placeholder="Especie"/> 
+
+            <input class="datosMascota" type="text" id="razaMascota" name="razaMascota" placeholder="Raza"/> 
+
+            <input class="datosMascota" type="number" id="edadMascota" name="edadMascota" placeholder="Edad"/> 
+
+            <input class="datosMascota" type="text" id="dueñoMascota" name="duenoMascota" placeholder="Dueño"/> 
+
+            <input class="datosMascota" type="numbre" id="contactoMascota" name="contactoMascota" placeholder="Contacto"/> 
+ 
+            <section id="option-buttons">
+                <button type="submit" class="boton" id="form-button"> Completar </button> 
+                <button type="reset" class="boton" id="form-button"> Cancelar </button>
+            </section>
+
+        </form>
+    </section>
+
+
+    <!--pie de pagina -->
+        <footer> 
+            <div id="final">
+                <p> Copyright &copy 2025 </p>
+                <p> | </p>
+                <a id="contact" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1"> Contáctanos</a>
+            </div>
+        </footer>
+</body>
+</html>

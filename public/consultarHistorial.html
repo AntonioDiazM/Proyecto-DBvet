@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Consultar historial</title>
+        <link rel="stylesheet" href="css/estilos.css"/>
+    </head>
+    <body id="bg-web">
+        <!--encabezado con bonotes para redireccionar -->
+        <section class="encabezado">
+            <a href="pag1.php"><button type="submit" class="header-button" id="redirection-button"> Volver a inicio </button></a>
+        </section>
+        <!--espacio para ingresar el id de la mascota la cual se quiere conocer su historial-->
+        <section class="form-container" id="datosConsultarHistorial">
+            <form action="consultarHistorial.php" method="post" >
+
+                <h1>Consulta Historial</h1>
+
+                <input class="datosMascota" type="text" id="" name="id_Mascota" placeholder="id mascota"/>
+
+                <button type="submit" class="boton" id="form-button"> Consultar </button>
+
+            </form>
+        </section>
+        <!--pie de pagina -->
+        <footer> 
+            <div id="final">
+                <p> Copyright &copy 2025 </p>
+                <p> | </p>
+                <a id="contact" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1"> Contáctanos</a>
+            </div>
+        </footer>
+    </body>
+</html>

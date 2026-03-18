@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subir datos</title>
+    <!-- conexion con el archivo css-->
+    <link rel="stylesheet" href="css/estilos.css"/>
+</head>
+<body id="bg-web">
+    <!--encabezado de la pagina con los botones para volver o redireccionar a las otras paginas  -->
+    <section class="encabezado">
+        <a href="pag1.php"><button type="submit" class="header-button" id="redirection-button"> Volver a inicio </button> </a>
+    </section>
+    <!--formulario para el ingreso de datos de las respectivas citas  -->
+    <section class="form-container" > 
+        <!--este formulario se ingresaran los datos resultados de la cita , tendra la fecha que sera de ingreso manual igual que la id de la mascota 
+        , la id del veterinario tambien sera de ingreso manual , la id de la cita sera un dato autoincrementado en la base de datos  -->
+        <form action="subirDatos.php" method="post" >
+
+            <h1>Datos de la consulta</h1>
+
+            <input class="espacioSubirDatos" type="text" id="" name="id_Mascota" placeholder="Id mascota"/> 
+
+            <input class="espacioSubirDatos" type="text" id="" name="idVeterinario"  placeholder="Id veterinario"/> 
+
+            <input class="espacioSubirDatos" type="date" id="" name="fechaCita"  placeholder="Fecha"/> 
+
+            <textarea id="descripcionCita" name="descripcionCita"  placeholder="Descripción" rows="9"></textarea>
+
+            <div id="option-buttons">
+                <button type="submit" class="boton" id="form-button"> Completar </button>  
+    
+                <button type="reset" class="boton" id="form-button"> Cancelar </button>
+            </div>
+ 
+            
+        </form>
+    </section>
+    <!--los espacios es para que todo cuadre bien -->
+    <!--pie de pagina  -->
+        <footer> 
+            <div id="final">
+                <p>Copyright &copy 2026 </p>
+                <p> | </p>
+                <a id="contact" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1"> Contáctanos </a>
+            </div>
+        </footer>
+</body>
+</html>

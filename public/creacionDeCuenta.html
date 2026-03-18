@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title> Crear nueva cuenta </title>
+    <link rel="stylesheet" href="css/estilos.css"/>
+</head>
+    <body>
+        <section id="marca">
+            <img src="img/logo.png" class="logo" id="imagenDBVet"/>
+        </section>
+        <section class="form-container" >
+            <!--Formulario para crear los espacios donde el usuario ingresara sus datos -->
+            <form class="Formulario_de_creacion" id="Formulario_de_creacion"  action="crearCuenta.php" method="post" >
+
+                <h1> Crear cuenta </h1>
+
+                <input class="espacioParaDatos" type="text" id="Ingresar_Nombre" name="Ingresar_Nombre" placeholder="Nombre"  /> 
+
+                <input class="espacioParaDatos" type="text" id="Ingresar_apellido" name="Ingresar_apellido" placeholder="Apellido" /> 
+
+                <input class="espacioParaDatos" type="text" id="Ingresar_gmail" name="Ingresar_gmail" placeholder="Gmail" /> 
+
+                <input class="espacioParaDatos" type="text" id="Ingresar_contacto" name="Ingresar_contacto" placeholder="DNI" /> 
+
+                <input class="espacioParaDatos" type="password" id="Ingresar_codigo_de_seguridad" name="Ingresar_codigo_de_seguridad" placeholder="Contraseña" /> 
+
+                <input class="espacioParaDatos" type="password" id="confirmacion_codigo" name="confirmacion_codigo" placeholder="Confirmar contraseña"/> 
+
+                <section id="option-buttons">
+
+                    <button type="submit" class="boton" id="form-button"> Completar </button>
+
+                    <a href="index.html">
+                        <button type="button" class="boton" id="form-button"> Cancelar </button>
+                    </a>
+
+                </section>
+
+            </form>
+        </section>
+        <!--pie de pagina -->
+        <footer> 
+            <div id="final">
+                <p> Copyright &copy 2025 </p>
+                <p> | </p>
+                <a id="contact" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1"> Contáctanos</a>
+            </div>
+        </footer>
+    </body>
+</html>
